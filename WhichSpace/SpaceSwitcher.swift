@@ -1149,7 +1149,7 @@ enum SpaceSwitcher {
             return nil
         }
 
-        let progress = goRight ? 1.0 : -1.0
+        let progress = goRight ? 1e-4 : -1e-4 // disables animation
         let signedVelocity = goRight ? velocity : -velocity
 
         event.setIntegerValueField(Field.eventType, value: EventType.dockControl)
